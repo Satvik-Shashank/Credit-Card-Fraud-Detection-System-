@@ -1,0 +1,33 @@
+# dataset - too large for github
+data/creditcard.csv
+data/*.csv
+
+# virtual environment
+venv/
+env/
+
+# python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# model files - large, regenerate with main.py
+outputs/models/*.pkl
+
+# jupyter checkpoints
+.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
+
+# logs
+pipeline.log
+*.log
+
+# os stuff
+.DS_Store
+Thumbs.db
+
+# ide
+.vscode/
+.idea/
