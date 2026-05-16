@@ -12,7 +12,7 @@
 
 <br/>
 
-> A complete end-to-end machine learning project built to detect fraudulent credit card transactions using classical ML algorithms, SMOTE oversampling, and SHAP explainability. Built as a 2nd-year BTech student project.
+> A complete end-to-end machine learning project built to detect fraudulent credit card transactions using classical ML algorithms, SMOTE oversampling, and SHAP explainability.
 
 <br/>
 
@@ -276,9 +276,9 @@ jupyter notebook
 | `03_logistic_regression.ipynb` | Training LR, understanding class_weight, confusion matrix walkthrough, precision vs recall, interview Q&A |
 
 Each notebook includes:
-- Student-written explanations
-- Visual outputs
-- Interview talking points at the end of each section
+- Step-by-step explanations with inline comments
+- Visual outputs for every key step
+- Conceptual breakdowns at the end of each section
 
 ---
 
@@ -326,7 +326,7 @@ This project is licensed under the **MIT License** — see the [LICENSE](LICENSE
 
 <div align="center">
 
-Made with 🤍 by **Satvik Shashank** — BTech Student
+Made with 🤍 by **Satvik Shashank**
 
 ⭐ Star this repo if you found it helpful!
 
